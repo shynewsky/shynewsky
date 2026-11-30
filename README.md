@@ -91,7 +91,7 @@
 - <strong>MOS Master</strong> | 2022.08.27.
 
 #### Foreign Language Certificate
-- <strong>한자급수자격검정 2급</strong> | 2027 예정
+- <strong>한자급수자격검정2급</strong> | 2027 예정
 - <strong>OPIc English IH</strong> | 2024.11.30.
 - <strong>TOEIC (950/990)</strong> | 2024.11.24.
 - <strong>TOEIC Speaking AL (170/200)</strong> | 2024.11.16.
@@ -100,10 +100,10 @@
 
 ---
 
-## ⏱️ How Did I Get Here?
+## ⏱️ Story I Got Here?
 
 #### St.Francis College, Brazil | 2009-2014
-> 실험 위주로 진행되는 과학에 재미를 느껴, 선생님을 본받아 [생명과학선생님] 이 되고 싶었습니다.
+> 실험 위주로 진행되는 과학 수업에 재미를 느껴, 선생님을 본받아 [생명과학 선생님] 이 되고 싶었습니다.
 
 #### Hangaram Highschool, Korea / Rank 2.96 | 2015-2018
 > 생명과학에 몰두하던 중, 동물원 윤리에 대한 책에 감명받아 [가상현실 동물원] 을 만들고 싶었습니다.
