@@ -126,5 +126,5 @@
 #### Samsung SW·AI Academy / 1600h | 2025-2026
 > AIoT 트랙과 자율주행 로봇 트랙을 이수하며, [의료 로봇] 에 관심을 갖게 되었습니다
 
-#### EndoRobotics R&D | 2026-Present
+#### EndoRobotics R&D / Embedded | 2026-Present
 > [EndoCubot - ERCP Simulator] 프로그램 개발 및 <br>전임상실험, 사용적합성 테스트와 성능시험보고서 작성을 진행하고 있습니다
