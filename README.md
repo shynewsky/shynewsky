@@ -34,7 +34,7 @@
 
 ## 🎯 Projects I Contributed?
 
-#### EndoRobotics / 'EndoCubot ERCP Simulator' | 2026.07.-Present
+#### EndoRobotics / 'EndoCubot - ERCP Simulator' | 2026.07.-Present
 - 소개 : 방사선 피폭 없이 ERCP 시술의 측시경 및 가이드와이어 사용 합동 연습을 위한 모듈
 - 기술 : RaspberryPi, Python, 필드리서치, UI데이터분석
 
@@ -46,7 +46,7 @@
 - 소개 : AI CCTV 기반 지하철 플랫폼 혼잡도 분석 서비스
 - 기술 : Jetson, TensorRT, YOLOv8, MQTT, Kotlin
 
-#### ZionNetwork / 'HAIO ICU Ventilator Simulator' | 2022.07.
+#### ZionNetwork / 'HAIO - ICU Ventilator Simulator' | 2022.07.
 - 소개 : 신속성과 정확성을 요구하는 중환자실 인공호흡기 연습을 위한 VR 시뮬레이터 프로그램
 - 기술 : 데스크리서치, 필드리서치, 시나리오, 펑션트리
 
@@ -127,4 +127,4 @@
 > AIoT 트랙과 자율주행 로봇 트랙을 이수하며, [의료 로봇] 에 관심을 갖게 되었습니다
 
 #### EndoRobotics R&D / Embedded | 2026-Present
-> [EndoCubot - ERCP Simulator] 프로그램 개발 및 <br>전임상실험, 사용적합성 테스트와 성능시험보고서 작성을 진행하고 있습니다
+> [ERCP 시술 시뮬레이터] 프로그램 개발 및 <br>전임상실험, 사용적합성 테스트와 성능시험보고서 작성을 진행하고 있습니다
