@@ -15,9 +15,9 @@
 ## 🛠 Skills I Have?
 
 #### UX Tech
-- <strong>Prototype</strong> : Figma, AdobeXD, Protopie
+- <strong>Prototype</strong> : Figma, AdobeXD
 - <strong>Design</strong> : Photoshop, Illustrator, Indesign
-- <strong>Modelling</strong> : Blender
+- <strong>Modelling</strong> : Blender, BlenderMCP, BambuStudio
 - <strong>Video</strong> : PremeierePro, AfterEffect, Audition
 - <strong>Office</strong> : Word, Excel, Powerpoint
 
@@ -36,7 +36,7 @@
 
 #### EndoRobotics / 'EndoCubot - ERCP Simulator' | 2026.07.-Present
 - 소개 : 방사선 피폭 없이 ERCP 시술의 측시경 및 가이드와이어 사용 합동 연습을 위한 모듈
-- 기술 : RaspberryPi, Python, 필드리서치, UI데이터분석
+- 기술 : RaspberryPi, 필드리서치, UI데이터분석, BlenderMCP
 
 #### SSAFY / '수확행' | 2026.03.-2026.04.
 - 소개 : AI 자율주행 로봇 기반 무인 농작물 케어·수확 서비스
@@ -90,7 +90,7 @@
 - <strong>PCCE Lv3 (C++)</strong> | 2025.02.02.
 - <strong>MOS Master</strong> | 2022.08.27.
 
-#### Foreign Language Certificate
+#### Language Certificate
 - <strong>한자급수자격검정2급</strong> | 2027 예정
 - <strong>OPIc English IH</strong> | 2024.11.30.
 - <strong>TOEIC (950/990)</strong> | 2024.11.24.
